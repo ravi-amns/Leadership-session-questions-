@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EQ × IQ — Reflection Assessment</title>
+<meta name="description" content="A 20-question EQ and IQ reflection assessment.">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="./"><span class="brand-mark">E×I</span><span>EQ <i>×</i> IQ</span></a><nav><a href="#about">About</a><a href="#assessment">Assessment</a><a href="?admin=1">Admin</a></nav></header>
+<main>
+<section class="hero" id="about"><div class="eyebrow">A SELF-REFLECTION EXPERIENCE · 20 QUESTIONS</div><h1>Understand how you<br><em>think</em> and <em>feel.</em></h1><p class="lead">A short set of yes-or-no questions exploring emotional awareness and logical thinking. Get your personal score as soon as you finish.</p><div class="hero-actions"><a class="btn primary" href="#assessment">Start assessment <span>↗</span></a><button class="btn secondary" id="shareBtn">Share with friends ↗</button></div><div class="hero-note"><span class="dot"></span> No account or login required · About 3–5 minutes</div></section>
+<section class="assessment card" id="assessment"><div class="section-head"><div><div class="eyebrow">YOUR ASSESSMENT</div><h2>Let's get to know you.</h2></div><div class="count-pill">20 QUESTIONS</div></div>
+<div id="setup"><label for="participantName">Your name</label><input id="participantName" maxlength="80" placeholder="Enter your name" autocomplete="name"><p class="muted small">Your name will be stored with your answers so the organiser can review the results.</p><div class="consent"><input type="checkbox" id="consent"><label for="consent">I agree to submit my name and answers for this assessment.</label></div><button class="btn primary full" id="beginBtn">Begin questions <span>→</span></button></div>
+<form id="quiz" class="hidden"><div class="progress-row"><span id="progressLabel">Question 1 of 20</span><span id="progressPct">5%</span></div><div class="progress"><span id="progressBar"></span></div><div id="questionList"></div><div class="quiz-actions"><button type="button" class="btn secondary" id="backBtn">← Back</button><button type="button" class="btn primary" id="nextBtn">Next question →</button><button type="submit" class="btn primary hidden" id="submitBtn">Submit assessment ✓</button></div></form>
+<div id="result" class="hidden"></div><div id="status" class="status" role="status"></div></section>
+<section class="info-grid"><article><span class="info-num">01</span><h3>Answer honestly</h3><p>Choose the answer that best reflects your usual behaviour, not what sounds ideal.</p></article><article><span class="info-num">02</span><h3>Get your result</h3><p>Your EQ and IQ category counts are calculated as soon as your answers are submitted.</p></article><article><span class="info-num">03</span><h3>Keep it in perspective</h3><p>This is an informal reflection activity, not a clinical or scientifically validated IQ test.</p></article></section>
+</main><footer><span>EQ × IQ Reflection</span><span>Thoughtful answers. Better self-awareness.</span></footer>
+<script src="app.js"></script>
+</body></html>
